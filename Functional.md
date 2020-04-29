@@ -1,2 +1,2 @@
 * User can search/view different SpaceX launches and see associated data
-* 
+* User can view upcoming launches, view the location of the launch, AND (using a separate weather API) user can see the local weather on the date of the launch
